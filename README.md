@@ -1,6 +1,6 @@
 # Mi Primer PR
 
-Este repositorio es un proyecto de práctica para aprender el flujo de trabajo de Git y GitHub: crear una rama, aser cambios, y abrir un Pull Request.
+Este repositorio es un proyecto de práctica para aprender el flujo de trabajo de Git y GitHub: crear una rama, hacer cambios, y abrir un Pull Request.
 
 ## ¿Qué es este proyecto?
 
